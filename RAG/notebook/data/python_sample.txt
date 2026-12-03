@@ -1,0 +1,143 @@
+Machine Learning
+
+Machine Learning (ML) is a branch of Artificial Intelligence that enables computers to learn patterns from data and make predictions without being explicitly programmed. ML algorithms improve their performance as they are exposed to more data.
+
+Types of Machine Learning:
+1. Supervised Learning
+2. Unsupervised Learning
+3. Reinforcement Learning
+
+Common applications include spam detection, recommendation systems, fraud detection, and image classification.
+
+Artificial Intelligence
+
+Artificial Intelligence (AI) is the field of computer science focused on creating systems that can perform tasks requiring human intelligence. These tasks include reasoning, problem solving, language understanding, and decision making.
+
+Examples of AI applications:
+- Virtual Assistants
+- Self-driving Cars
+- Chatbots
+- Medical Diagnosis Systems
+
+Data Science
+
+Data Science is the process of extracting insights and knowledge from structured and unstructured data. It combines statistics, programming, machine learning, and domain expertise.
+
+Main steps in Data Science:
+1. Data Collection
+2. Data Cleaning
+3. Data Analysis
+4. Data Visualization
+5. Model Building
+6. Deployment
+
+Python
+
+Python is a high-level programming language widely used in Data Science, Artificial Intelligence, Web Development, and Automation.
+
+Popular Python libraries:
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- TensorFlow
+- PyTorch
+
+Pandas
+
+Pandas is a Python library used for data manipulation and analysis. It provides DataFrame and Series data structures for handling tabular data efficiently.
+
+Common Pandas operations:
+- read_csv()
+- head()
+- tail()
+- groupby()
+- merge()
+- apply()
+
+NumPy
+
+NumPy is a Python library used for numerical computing. It provides support for arrays, matrices, and mathematical operations.
+
+Key features:
+- Fast array operations
+- Linear algebra
+- Random number generation
+- Statistical functions
+
+Deep Learning
+
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers to learn complex patterns from data.
+
+Applications:
+- Image Recognition
+- Speech Recognition
+- Natural Language Processing
+- Autonomous Vehicles
+
+RAG
+
+Retrieval-Augmented Generation (RAG) is an AI architecture that combines information retrieval with language generation. It retrieves relevant documents from a knowledge base and uses them as context for generating answers.
+
+RAG Components:
+1. Documents
+2. Embeddings
+3. Vector Database
+4. Retriever
+5. Large Language Model
+
+Benefits:
+- Reduced hallucinations
+- More accurate answers
+- Ability to use private data
+
+Vector Database
+
+A Vector Database stores numerical vector representations called embeddings. It enables similarity search for AI applications.
+
+Popular vector databases:
+- ChromaDB
+- FAISS
+- Pinecone
+- Weaviate
+
+Embeddings
+
+Embeddings are numerical representations of text that capture semantic meaning. Similar texts have similar vector representations.
+
+Uses:
+- Semantic Search
+- Recommendation Systems
+- Clustering
+- RAG Applications
+
+Large Language Models
+
+Large Language Models (LLMs) are neural networks trained on massive datasets to understand and generate human language.
+
+Examples:
+- GPT Models
+- Llama Models
+- Qwen Models
+- Gemma Models
+
+LangChain
+
+LangChain is a framework for building applications powered by Large Language Models. It provides tools for prompt engineering, retrieval, memory, and agent development.
+
+Common Components:
+- Prompt Templates
+- Chains
+- Retrievers
+- Vector Stores
+- Output Parsers
+
+ChromaDB
+
+ChromaDB is an open-source vector database used for storing embeddings and performing semantic search. It is commonly used in RAG applications.
+
+Features:
+- Fast similarity search
+- Local storage
+- Integration with LangChain
+- Lightweight deployment
